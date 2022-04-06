@@ -34,6 +34,14 @@ git add filename
 git commit -m "A DESCRIPTION OF THE CHANGES IN THIS COMMIT"
 ```
 
+### Submit your Code via GitHub UI
+If your code is simple, containing only 1-2 files, you might want to skip using the `git` command altogether and submit your code from the GitHub UI directly. 
+
+On the forked repo, open the directory that your file should be placed in. Use the `Add File` option to create a new file, or upload your files into your forked repo. Provide a commit message for the new file(s). That is all.
 
 ### Submit a PR (Pull Request)
-Once your code is ready for review, you will need to create a PR and submit it for code review. Open the Github page for your forked repo. On that page, you will see
+Once your code is ready for review, you will need to create a PR and submit it for code review. Open the Github page for your forked repo. On that page, you will see an option to `Fetch Upstream`, as shows in this image:
+
+![Fetch Upstream](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/blob/main/images/fetch_upstream_contribute.png)
+
+By clicking on this option, you will sync up your forked repo with the original one, downloading all the recent changes into your forked repo. This might cause some merging conflicts that need be resolved. Otherwise, you should be ready to create a PR. Click on `Contribute` to create a new PR.
