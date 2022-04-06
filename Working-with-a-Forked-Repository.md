@@ -14,6 +14,7 @@ git clone git@github.com:YOUR_GITHUB_ID/public-datasets-pipelines.git
 ```
 
 * Set up the original repo as upstream: 
+Go to the root directory of the cloned repo and use this command to set up the upstream:
 ```
 git remote add upstream https://github.com/GoogleCloudPlatform/public-datasets-pipelines.git
 ```
