@@ -7,9 +7,24 @@ Make sure the dataset you choose is tabular and onboarded by our team. There sho
 
 ### Write your Query Snippet
 Your query snippet can be anything you want, as long as it shows something interesting about the dataset. So, a simple `SELECT * FROM table` is not an ideal snippet. Some ideas to explore may be:
+
 * Correlation/Causation Analysis
 * Time Series Analysis
 * BQML
 * Trends
+
+### Provide Metadata
+For each query snippet, you'll need to provide a number of metadata in an `artifact.yaml` file. Here is a sample of how the file should look like:
+```
+artifact:
+  title: The Title for the Query Snippet
+  description: A brief description of that the query snippet shows.
+  tier:free
+```
+
+### Submit the Code
+Your code needs to be submitted for review via a Pull Request. [Here](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Working-with-a-Forked-Repository) is a guideline to show how to do it. 
+
+### Example
 
 
