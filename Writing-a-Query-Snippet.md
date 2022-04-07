@@ -28,7 +28,7 @@ Your code needs to be submitted for review via a Pull Request. [Here](https://gi
 ### Example
 Let's assume you wrote a query snippet for [austin_bikeshare](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/tree/main/datasets/austin_bikeshare) dataset which find the high bike traffic areas in Austin and save it in a file called `austin_bike_traffic.sql`.
 
-For each dataset, all the query snippets should be places in a new subdirectory under `.../docs/queries`. For our example, let's create a subdirectory called `bike_traffic` and place both `austin_bike_traffic.sql` and `artifact.yaml` inside it. So, the final tree structure should look something like this: 
+For each dataset, all the query snippets should be places in a new subdirectory under `.../docs/queries`. For this example, create a subdirectory called `bike_traffic` and place both `austin_bike_traffic.sql` and `artifact.yaml` inside it. So, the final tree structure should look something like this: 
 
 ```
 ├── datasets
