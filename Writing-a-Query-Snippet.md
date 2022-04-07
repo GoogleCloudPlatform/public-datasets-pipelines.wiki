@@ -26,5 +26,14 @@ artifact:
 Your code needs to be submitted for review via a Pull Request. [Here](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Working-with-a-Forked-Repository) is a guideline to show how to do it. 
 
 ### Example
+Let's assume you wrote a query snippet for [austin_bikeshare](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/tree/main/datasets/austin_bikeshare) dataset which find the high bike traffic areas in Austin and save it in a file called `austin_bike_traffic.sql`.
 
-
+```
+├── datasets
+└── austin_bikeshare
+    └── docs  
+        └── queries
+            └── bike_traffic
+                ├── austin_bike_traffic.sql
+                └── artifact.yaml
+```
