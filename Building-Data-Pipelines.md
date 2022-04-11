@@ -4,7 +4,7 @@ Cloud-native, data pipeline architecture for onboarding public datasets to [Data
 
 # Overview
 
-![public-datasets-pipelines](images/architecture.png)
+![public-datasets-pipelines](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/blob/main/images/architecture.png)
 
 # Building Data Pipelines
 
