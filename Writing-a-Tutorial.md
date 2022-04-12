@@ -17,5 +17,19 @@ You may start by downloading a copy of the [template](https://github.com/GoogleC
 
 ### Development Tips
 * While Colab offers many cool macros and shortcuts, we ask you not to use them, since these tutorials should also be runnable in [Workbench](https://cloud.google.com/vertex-ai-workbench), and locally. 
-* To help the reader understand your tutorial easier, make sure to add enough description in markdown cells before your code cells. 
+* To help the reader understand your tutorial easier, make sure to add enough description in markdown cells before your code cells.
+* We encourage you to submit your notebook for code review via a Pull Request on GitHub. This helps us to keep track of your progress, and you have access to the history of your work later on.
 * When you are done with your code, try and download your notebook to your local machine and run it locally to make sure it still runs without any issues.
+
+### Providing Metadata
+Each tutorial requires a number of metadata, which should be stored in a `artifact.yaml` file. Here is an example of how the file should look like:
+```yaml
+artifact:
+  title: The title of your tutorial
+  description: A brief description of what the tutorial is about.
+  tags:
+    - libraries:sklearn,matplotlib
+    - ml:classification
+    - vertical:government
+    - tier:free
+```
