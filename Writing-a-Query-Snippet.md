@@ -2,10 +2,10 @@ Query Snippets are a great way to uncover hidden patterns and insights in a data
 
 The steps to add a query snippet to the repository are pretty straightforward:
 
-### Choose a Dataset
+## Choose a Dataset
 Make sure the dataset you choose is tabular and onboarded by our team. There should be a directory available for that dataset [here](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/tree/main/datasets).
 
-### Write your Query Snippet
+## Write your Query Snippet
 Your query snippet can be anything you want, as long as it shows something interesting about the dataset. So, a simple `SELECT * FROM table` is not an ideal snippet. Some ideas to explore may be:
 
 * Correlation/Causation Analysis
@@ -13,7 +13,7 @@ Your query snippet can be anything you want, as long as it shows something inter
 * BQML
 * Trends
 
-### Provide Metadata
+## Provide Metadata
 For each query snippet, you'll need to provide a number of metadata in an `artifact.yaml` file. Here is a sample of how the file should look like:
 ```
 artifact:
@@ -22,10 +22,10 @@ artifact:
   tier:free
 ```
 
-### Submit the Code
+## Submit the Code
 Your code needs to be submitted for review via a Pull Request. [Here](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Working-with-a-Forked-Repository) is a guideline to show how to do it. 
 
-### Example
+## Example
 Let's assume you wrote a query snippet for [austin_bikeshare](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/tree/main/datasets/austin_bikeshare) dataset which find the high bike traffic areas in Austin and save it in a file called `austin_bike_traffic.sql`.
 
 For each dataset, all the query snippets should be places in a new subdirectory under `.../docs/queries`. For this example, create a subdirectory called `bike_traffic` and place both `austin_bike_traffic.sql` and `artifact.yaml` inside it. So, the final tree structure should look something like this: 
