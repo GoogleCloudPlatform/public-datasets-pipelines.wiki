@@ -92,6 +92,9 @@ def test_get_details(tb):
 
 A full example can be found [here](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/blob/main/datasets/san_francisco_311/docs/tutorials/predict_weekly_calls/sf_311_weekly_calls_prediction_test.py).
 
+### [Optional] Detailed Description
+If you want, you may provide an `overview.md` file with more details about your tutorial and include it alongside your other files for your tutorial.
+
 ## Submit the Code
 Your code needs to be submitted for review via a Pull Request. [Here](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Working-with-a-Forked-Repository) is a guideline to show how to do it. We encourage you to submit your tutorial frequently for review on GitHub for incremental feedback from the reviewers.
 
