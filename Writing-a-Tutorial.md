@@ -6,6 +6,16 @@ A tutorial in this repository is referred to a Jupyter notebook which is written
 * Supervised Learning, such as Classification, Regression, Forecasting, etc
 * Unsupervised Learning, such as clustering
 
-Choose a Dataset
+## Choose a Dataset
 Make sure the dataset you choose is tabular and onboarded by our team. There should be a directory available for that dataset [here](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/tree/main/datasets).
 
+## Write your Tutorial
+Your tutorial can be anything you want, as long as it shows something interesting about the dataset.
+
+### Colab Development
+You may start by downloading a copy of the [template](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/blob/main/samples/tutorial.ipynb) and upload it to [Colab](https://colab.sandbox.google.com/).
+
+### Development Tips
+* While Colab offers many cool macros and shortcuts, we ask you not to use them, since these tutorials should also be runnable in [Workbench](https://cloud.google.com/vertex-ai-workbench), and locally. 
+* To help the reader understand your tutorial easier, make sure to add enough description in markdown cells before your code cells. 
+* When you are done with your code, try and download your notebook to your local machine and run it locally to make sure it still runs without any issues.
