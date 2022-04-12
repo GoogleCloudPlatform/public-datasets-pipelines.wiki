@@ -22,6 +22,9 @@ artifact:
   tier:free
 ```
 
+### [Optional] Detailed Description
+If you want, you may provide an `overview.md` file with more details about your query snippet and include it alongside your other files for your query snippet.
+
 ## Submit the Code
 Your code needs to be submitted for review via a Pull Request. [Here](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Working-with-a-Forked-Repository) is a guideline to show how to do it. 
 
