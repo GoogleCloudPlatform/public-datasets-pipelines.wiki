@@ -33,3 +33,61 @@ artifact:
     - vertical:government
     - tier:free
 ```
+
+The `vertical` variable is one of `healthcare`, `environment`, `finance`, `information`, `education`, `retail`, `government`, and `manufacturing`. `tier' is one of `free' or `paid`, and it is `paid` only when the tutorial requires some GCP services such as Vertex AI.
+
+### Testing
+Each notebook tutorial requires a test file. We use [testbook](https://github.com/nteract/testbook) to write our test units. Let's assume we have a simple notebook called `my_notebook.ipynb` with the following four cells:
+
+```jupyter
+# Cell 1
+import pandas as pd
+from google.cloud import bigquery
+```
+
+```python
+# Cell 2
+QUERY = 'SELECT * FROM table LIMIT 1000'
+```
+
+```python
+# Cell 3
+bqclient = bigquery.Client(project='my_project')
+dataframe = bqclient.query(QUERY).result().to_dataframe()
+```
+
+```python
+# Cell 4
+var = 3 + 4
+```
+
+In our test, we want to mock the bigquery client and avoid making a real request. The trick is to inject a cell before calling `bigquery.Client` and mock it. Here is how to do it using `testbook`:
+
+```python
+from testbook import testbook
+
+@testbook('./my_notebook.ipynb')
+def test_get_details(tb):
+    tb.inject(
+        """
+        import mock
+        mock_client = mock.MagicMock()
+        mock_df = pd.DataFrame()
+        mock_df['week'] = range(10)
+        mock_df['count'] = 5
+        p1 = mock.patch.object(bigquery, 'Client', return_value=mock_client)
+        mock_client.query().result().to_dataframe.return_value = mock_df
+        p1.start()
+        """,
+        before=2,
+        run=False
+    )
+    tb.execute()
+    dataframe = tb.get('dataframe')
+    assert dataframe.shape == (10, 2)
+
+    var = tb.get('var')
+    assert var == 7
+```
+
+A full example can be found [here](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/blob/main/datasets/san_francisco_311/docs/tutorials/predict_weekly_calls/sf_311_weekly_calls_prediction_test.py).
