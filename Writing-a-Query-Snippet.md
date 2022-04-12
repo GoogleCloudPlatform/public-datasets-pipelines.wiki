@@ -13,7 +13,12 @@ Your query snippet can be anything you want, as long as it shows something inter
 * BQML
 * Trends
 
-## Provide Metadata
+### Development Tips
+* Write and edit your query in [BigQuery Console](https://pantheon.corp.google.com/bigquery).
+* For large queries, please use [Table Sampling](https://cloud.google.com/bigquery/docs/table-sampling).
+* Once your query is ready, save it in a `.sql` file and add some comments above your query (see [this](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/blob/main/datasets/san_francisco_311/docs/queries/category_by_complaint_source/category_by_complaint_source.sql) example).
+
+### Provide Metadata
 For each query snippet, you'll need to provide a number of metadata in an `artifact.yaml` file. Here is a sample of how the file should look like:
 ```
 artifact:
