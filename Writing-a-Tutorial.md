@@ -92,6 +92,12 @@ def test_get_details(tb):
 
 A full example can be found [here](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/blob/main/datasets/san_francisco_311/docs/tutorials/predict_weekly_calls/sf_311_weekly_calls_prediction_test.py).
 
+In order to run the test file and see if your tests pass, you can use Poetry. Run the following command from the root directory of the repository:
+
+```bash
+poetry run python -m pytest -v datasets/DATASET_NAME/docs/tutorials/TUTORIAL_DIRECTORY/NOTEBOOK_test.py
+```
+
 ### [Optional] Detailed Description
 If you want, you may provide an `overview.md` file with more details about your tutorial and include it alongside your other files for your tutorial.
 
