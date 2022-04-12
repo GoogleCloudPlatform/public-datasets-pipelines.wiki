@@ -42,7 +42,7 @@ If your code is simple, containing only 1-2 files, you might want to skip using 
 On the forked repo page, open the directory that your file should be placed in. Use the `Add File` option to create a new file, or upload your files into your forked repo. Provide a commit message for the new file(s). That is all.
 
 ### Submit a PR (Pull Request)
-Once your code is ready for review, you will need to create a PR and submit it for code review. Open the Github page for your forked repo. On that page, you will see an option to `Fetch Upstream`, as shows in this image:
+Once your code is ready for review, you will need to create a PR and submit it for code review. Open the Github page for your forked repo. On that page, you will see an option to `Fetch Upstream`, as shown in this image:
 
 ![Fetch Upstream](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/blob/main/images/fetch_upstream_contribute.png)
 
