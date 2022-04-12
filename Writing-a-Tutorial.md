@@ -98,14 +98,14 @@ Your code needs to be submitted for review via a Pull Request. [Here](https://gi
 ## Example
 Let's assume you wrote a tutorial for [austin_bikeshare](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/tree/main/datasets/austin_bikeshare) dataset which trains a model to predict the duration of a trip and save it in a file called `bike_trip_predict.ipynb`.
 
-For each dataset, all tutorials should be placed in a new subdirectory under `.../docs/tutorials`. For this example, create a subdirectory called `trip_prediction` and place all your new files inside it. So, the final tree structure should look something like this: 
+For each dataset, all tutorials should be placed in a new subdirectory under `.../docs/tutorials`. For this example, create a subdirectory called `bike_trip_prediction` and place all your new files inside it. So, the final tree structure should look something like this: 
 
 ```
 ├── datasets
 └── austin_bikeshare
     └── docs  
         └── tutorials
-            └── bike_traffic
+            └── bike_trip_prediction
                 ├── bike_trip_predict.ipynb
                 ├── bike_trip_predict_test.py
                 └── artifact.yaml
