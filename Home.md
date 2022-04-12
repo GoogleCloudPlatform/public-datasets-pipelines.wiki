@@ -1,4 +1,4 @@
-Welcome to the Wiki pages for this repository. Here is the table of content for the Wiki pages:
+Welcome to the Wiki pages for this repository. Here is the table of content:
 
 * [Setting up Your Environment](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Setting-up-Your-Environment)
 * [Working with a Forked Repository](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Working-with-a-Forked-Repository)
