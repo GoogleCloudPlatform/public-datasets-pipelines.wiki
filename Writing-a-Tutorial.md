@@ -91,3 +91,22 @@ def test_get_details(tb):
 ```
 
 A full example can be found [here](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/blob/main/datasets/san_francisco_311/docs/tutorials/predict_weekly_calls/sf_311_weekly_calls_prediction_test.py).
+
+## Submit the Code
+Your code needs to be submitted for review via a Pull Request. [Here](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Working-with-a-Forked-Repository) is a guideline to show how to do it. 
+
+## Example
+Let's assume you wrote a tutorial for [austin_bikeshare](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/tree/main/datasets/austin_bikeshare) dataset which trains a model to predict the duration of a trip and save it in a file called `bike_trip_predict.ipynb`.
+
+For each dataset, all tutorials should be placed in a new subdirectory under `.../docs/tutorials`. For this example, create a subdirectory called `trip_prediction` and place all your new files inside it. So, the final tree structure should look something like this: 
+
+```
+├── datasets
+└── austin_bikeshare
+    └── docs  
+        └── tutorials
+            └── bike_traffic
+                ├── bike_trip_predict.ipynb
+                ├── bike_trip_predict_test.py
+                └── artifact.yaml
+```
