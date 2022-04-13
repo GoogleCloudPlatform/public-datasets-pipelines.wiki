@@ -1,0 +1,68 @@
+# Requirements
+
+## General
+- Python `>=3.8,<3.10`. We currently use `3.8`. For more info, see the [Cloud Composer version list](https://cloud.google.com/composer/docs/concepts/versioning/composer-versions).
+- [Poetry](https://github.com/python-poetry/poetry) for installing and managing dependencies.
+- [gcloud](https://cloud.google.com/sdk/gcloud) command-line tool with Google Cloud Platform credentials configured. Instructions can be found [here](https://cloud.google.com/sdk/docs/initializing).
+
+## For building data pipelines
+- Familiarity with [Apache Airflow](https://airflow.apache.org/docs/apache-airflow/stable/concepts/index.html) (`>=v2.1.4`)
+- [Terraform](https://learn.hashicorp.com/tutorials/terraform/install-cli) `>=v0.15.1`
+- [Google Cloud Composer](https://cloud.google.com/composer/docs/concepts/overview) environment running [Apache Airflow](https://airflow.apache.org/docs/apache-airflow/stable/concepts.html) `>=2.1.0` and Cloud Composer `>=2.0`. To create a new Cloud Composer environment, see [this guide](https://cloud.google.com/composer/docs/how-to/managing/creating).
+
+# Environment setup
+
+## gcloud
+Download and install the `gcloud` CLI tool [here](https://cloud.google.com/sdk/docs/install). Once installed, go through the initial setup via
+
+```bash
+gcloud init
+```
+
+## Poetry 
+We use [Poetry](https://github.com/python-poetry/poetry) to make environment dependencies more deterministic and uniform across different machines.
+
+If you haven't done so, install Poetry using these [instructions](https://python-poetry.org/docs/master/#installation). We recommend using poetry's official installer. Here is a quick installation set of commands:
+
+```bash
+# Install Poetry (Note: we will initially use their cutting-edge release due to some features needed there)
+curl -sSL https://install.python-poetry.org | python3 - --preview
+```
+
+### Installing dependencies
+Dependencies are specified in `pyproject.toml` and can be installed based on the dependency group you intend to use: `pipelines` or `docs`.
+
+#### Installing dependencies for pipeline development
+If you intend to develop data pipelines, install the dependencies as follows:
+
+```bash
+poetry install --only pipelines
+```
+
+#### Installing dependencies for documentation set
+If you intend to contribute content for the documentation set (a.k.a. doc set), install the dependencies as follows:
+```bash
+poetry install --only docs
+```
+
+## Additional setup
+
+### Setup Airflow (pipeline development only)
+After the dependencies are installed, initialize the Airflow database:
+
+```bash
+poetry run airflow db init
+```
+
+### Run unit tests
+To ensure you have a proper setup for pipeline development, run the tests:
+```
+poetry run python -m pytest -v tests
+```
+
+## Setup Colab (doc set only)
+The default development environment for the documentation set is [Colab](https://colab.sandbox.google.com/). If you choose to develop doc set content using your local machine, you'll need to authenticate yourself using `gcloud`:
+
+```bash
+gcloud auth login
+```
