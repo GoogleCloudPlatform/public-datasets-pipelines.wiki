@@ -22,11 +22,9 @@ gcloud init
 ## Poetry 
 We use [Poetry](https://github.com/python-poetry/poetry) to make environment dependencies more deterministic and uniform across different machines.
 
-If you haven't done so, install Poetry using these [instructions](https://python-poetry.org/docs/master/#installation). We recommend using poetry's official installer. Here is a quick installation set of commands:
+If you haven't done so, install Poetry using these [instructions](https://python-poetry.org/docs/master/#installation). We recommend using poetry's official installer:
 
 ```bash
-# Install Poetry 
-#
 # Note: We're currently using their preview branch for features not yet found in their official release.
 curl -sSL https://install.python-poetry.org | python3 - --preview
 ```
