@@ -39,28 +39,26 @@ If you intend to develop data pipelines, install the dependencies as follows:
 poetry install --only pipelines
 ```
 
-#### Installing dependencies for documentation set
-If you intend to contribute content for the documentation set (a.k.a. doc set), install the dependencies as follows:
+#### Installing dependencies for doc set development
+If you intend to contribute to the datasets' documentation set (a.k.a. doc set), install the dependencies as follows:
 ```bash
 poetry install --only docs
 ```
 
 ## Additional setup
 
-### Setup Airflow (pipeline development only)
+### Pipeline development: Setup Airflow and run unit tests
 After the dependencies are installed, initialize the Airflow database:
 
 ```bash
 poetry run airflow db init
 ```
 
-### Run unit tests
-To ensure you have a proper setup for pipeline development, run the tests:
+Finally, to ensure you have a proper setup for pipeline development, run the tests:
 ```
 poetry run python -m pytest -v tests
 ```
-
-## Setup Colab (doc set only)
+### Doc set development: Setup authentication for Colab
 The default development environment for the documentation set is [Colab](https://colab.sandbox.google.com/). If you choose to develop doc set content using your local machine, you'll need to authenticate yourself using `gcloud`:
 
 ```bash
