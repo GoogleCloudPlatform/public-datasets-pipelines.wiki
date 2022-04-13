@@ -47,7 +47,7 @@ poetry install --only docs
 
 ## Additional setup
 
-### Pipeline development: Setup Airflow and run unit tests
+### Pipeline development: Set up Airflow and run unit tests
 After the dependencies are installed, initialize the Airflow database:
 
 ```bash
@@ -58,7 +58,7 @@ Finally, to ensure you have a proper setup for pipeline development, run the tes
 ```
 poetry run python -m pytest -v tests
 ```
-### Doc set development: Setup authentication for Colab
+### Doc set development: Set up authentication for Colab
 The default development environment for the documentation set is [Colab](https://colab.sandbox.google.com/). If you choose to develop doc set content using your local machine, you'll need to authenticate yourself using `gcloud`:
 
 ```bash
