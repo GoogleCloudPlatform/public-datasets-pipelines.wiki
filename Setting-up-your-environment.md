@@ -19,7 +19,7 @@ Download and install the `gcloud` CLI tool [here](https://cloud.google.com/sdk/d
 gcloud init
 ```
 
-## Poetry 
+## Dependency management using Poetry 
 We use [Poetry](https://github.com/python-poetry/poetry) to make environment dependencies more deterministic and uniform across different machines.
 
 If you haven't done so, install Poetry using these [instructions](https://python-poetry.org/docs/master/#installation). We recommend using poetry's official installer:
