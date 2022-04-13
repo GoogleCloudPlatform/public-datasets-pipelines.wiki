@@ -25,7 +25,9 @@ We use [Poetry](https://github.com/python-poetry/poetry) to make environment dep
 If you haven't done so, install Poetry using these [instructions](https://python-poetry.org/docs/master/#installation). We recommend using poetry's official installer. Here is a quick installation set of commands:
 
 ```bash
-# Install Poetry (Note: we will initially use their cutting-edge release due to some features needed there)
+# Install Poetry 
+#
+# Note: We're currently using their preview branch for features not yet found in their official release.
 curl -sSL https://install.python-poetry.org | python3 - --preview
 ```
 
