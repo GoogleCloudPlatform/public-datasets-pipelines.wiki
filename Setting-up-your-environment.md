@@ -29,6 +29,16 @@ If you haven't done so, install Poetry using these [instructions](https://python
 curl -sSL https://install.python-poetry.org | python3 - --preview
 ```
 
+Once Poetry is installed, you may create a new virtual environment for it:
+```bash
+poetry init
+```
+
+You can activate the new virtual environment, if it is not already activated:
+```bash
+poetry shell
+```
+
 ### Installing dependencies
 Dependencies are specified in `pyproject.toml` and can be installed based on the dependency group you intend to use: `pipelines` or `docs`.
 
