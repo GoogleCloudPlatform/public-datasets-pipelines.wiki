@@ -36,6 +36,19 @@ artifact:
 
 The `vertical` variable is one of `healthcare`, `environment`, `finance`, `information`, `education`, `retail`, `government`, and `manufacturing`. `tier' is one of `free' or `paid`, and it is `paid` only when the tutorial requires some GCP services such as Vertex AI.
 
+### Formatting the Code
+We use flake8 to format the python code properly. The following commands should be helpful for this purpose:
+```bash
+# Running black on Python files:
+poetry run black .
+
+# Running flake8 on Python files:
+poetry run flake8 .
+
+# Running flake8 on Jupyter Notebook files:
+poetry run nbqa flake8 . 
+```
+
 ### Testing
 Each notebook tutorial requires a test file. We use [testbook](https://github.com/nteract/testbook) to write our test units. Let's assume we have a simple notebook called `my_notebook.ipynb` with the following four cells:
 
