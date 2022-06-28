@@ -4,6 +4,7 @@
 * [Working with a Forked Repository](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Working-with-a-Forked-Repository)
 * [Data Pipelines](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Pipelines)
   * [Building Data Pipelines](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Building-Data-Pipelines)
+  * [YAML config reference](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/YAML-config-reference)
 * [Documentation Set](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Documentation-Artifacts)
   * [Writing a Query Snippet](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Writing-a-Query-Snippet)
   * [Writing a Tutorial](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Writing-a-Tutorial)
