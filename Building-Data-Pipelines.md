@@ -1,5 +1,3 @@
-# Building Data Pipelines
-
 Configuring, generating, and deploying data pipelines in a programmatic, standardized, and scalable way is the main purpose of this repository.
 
 Follow the steps below to build a data pipeline for your dataset:
