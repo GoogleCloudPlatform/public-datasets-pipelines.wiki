@@ -1,4 +1,4 @@
-Welcome to the Wiki pages for this repository. Here is the table of content:
+Welcome to the documentation for our data pipeline and documentation set architecture.
 
 * [Setting up Your Environment](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Setting-up-Your-Environment)
 * [Working with a Forked Repository](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Working-with-a-Forked-Repository)
