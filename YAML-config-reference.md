@@ -3,7 +3,9 @@ YAML config files (or simply called "config files") are where you define your DA
 - `datasets/DATASET_NAME/pipelines/dataset.yaml`
 - `datasets/DATASET_NAME/pipelines/PIPELINE_NAME/pipeline.yaml`
 
-The [`samples` folder](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/tree/main/samples) contains comprehensive reference files for what can be include in the YAML config files. They contain descriptions and explanations for every GCP resource, Airflow operator, Airflow variable, and container images supported by this architecture. When building a new pipeline, you will probably only use a subset of these features. So feel free to copy the sample files in your working directories and modify them as needed.
+The [`samples` folder](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/tree/main/samples) contains comprehensive reference files for what can be include in the YAML config files. They contain explanations on how to configure every GCP resource, Airflow operator, Airflow variable, and container images for your data pipeline. 
+
+When building a new pipeline, you will probably only use a subset of what's currently supported. So feel free to copy the sample files in your working directories and modify them as needed.
 
 ## `dataset.yaml` config
 
