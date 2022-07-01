@@ -1,7 +1,7 @@
 Welcome to the documentation for our data pipeline and documentation set architecture.
 
-* [Setting up Your Environment](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Setting-up-Your-Environment)
-* [Working with a Forked Repository](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Working-with-a-Forked-Repository)
+* [Setting up your environment](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Setting-up-Your-Environment)
+* [Working with a forked repository](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Working-with-a-Forked-Repository)
 * [Data Pipelines](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Pipelines)
   * [Building Data Pipelines](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/Building-Data-Pipelines)
   * [YAML config reference](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/wiki/YAML-config-reference)
