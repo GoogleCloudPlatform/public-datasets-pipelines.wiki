@@ -22,13 +22,11 @@ Use only underscores and alpha-numeric characters for the names.
 
 ### Define your `dataset.yaml`
 
-If you created a new dataset directory above, you need to create a `datasets/$DATASET/pipelines/dataset.yaml` file. See this [section](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/blob/main/README.md#yaml-config-reference) for the `dataset.yaml` reference.
+If you created a new dataset directory above, you need to create a `datasets/$DATASET/pipelines/dataset.yaml` file. See [this file](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/blob/main/samples/dataset.yaml) for the `dataset.yaml` reference.
 
 ### Define your `pipeline.yaml`
 
-Create a `datasets/$DATASET/pipelines/$PIPELINE/pipeline.yaml` config file for your pipeline. See [here](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/blob/main/samples/) for the `pipeline.yaml` references.
-
-For a YAML config template using Airflow 1.10 operators, see [`samples/pipeline.airflow1.yaml`](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/blob/main/samples/pipeline.airflow1.yaml).
+Create a `datasets/$DATASET/pipelines/$PIPELINE/pipeline.yaml` config file for your pipeline. See [this file](https://github.com/GoogleCloudPlatform/public-datasets-pipelines/blob/main/samples/pipeline.yaml) for a comprehensive example of what can be included in the pipeline YAML config.
 
 As an alternative, you can inspect config files that are already in the repository and use them as a basis for your pipelines.
 
