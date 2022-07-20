@@ -19,6 +19,9 @@ Download and install the `gcloud` CLI tool [here](https://cloud.google.com/sdk/d
 gcloud init
 ```
 
+## Python
+We strongly recommend using a Python manager on your machine. If you are a Mac user, one solution is to use [Homebrew](https://brew.sh/) to install [pyenv](https://github.com/pyenv/pyenv). Once you have `pyenv` installed, you can install any python version you like. We currently support the `3.8.12` version of Python. Follow the instructions [here](https://github.com/pyenv/pyenv#set-up-your-shell-environment-for-pyenv) once you install pyenv to properly set up your shell environment.
+
 ## Dependency management using Poetry 
 We use [Poetry](https://github.com/python-poetry/poetry) to make environment dependencies more deterministic and uniform across different machines.
 
