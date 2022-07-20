@@ -20,7 +20,7 @@ gcloud init
 ```
 
 ## Python
-We strongly recommend using a Python manager on your machine. If you are a Mac user, one solution is to use [Homebrew](https://brew.sh/) to install [pyenv](https://github.com/pyenv/pyenv). Once you have `pyenv` installed, you can install any python version you like. We currently support the `3.8.12` version of Python. Follow the instructions [here](https://github.com/pyenv/pyenv#set-up-your-shell-environment-for-pyenv) once you install pyenv to properly set up your shell environment.
+We strongly recommend using a Python manager on your machine. If you are a Mac user, one solution is to use [Homebrew](https://brew.sh/) to install [pyenv](https://github.com/pyenv/pyenv). Once you have `pyenv` installed, you can install any python version you want. Follow the instructions [here](https://github.com/pyenv/pyenv#set-up-your-shell-environment-for-pyenv) once you install pyenv to properly set up your shell environment.
 
 ## Dependency management using Poetry 
 We use [Poetry](https://github.com/python-poetry/poetry) to make environment dependencies more deterministic and uniform across different machines.
@@ -32,30 +32,15 @@ If you haven't done so, install Poetry using these [instructions](https://python
 curl -sSL https://install.python-poetry.org | python3 - --preview
 ```
 
-Once Poetry is installed, you may create a new virtual environment for it:
-```bash
-poetry init
-```
-
-You can activate the new virtual environment, if it is not already activated:
+You can activate the new virtual environment, if it is not already activated. You will need to run this command every time you come back to this repo in your console and want to work on things:
 ```bash
 poetry shell
 ```
 
 ### Installing dependencies
-Dependencies are specified in `pyproject.toml` and can be installed based on the dependency group you intend to use: `pipelines` or `docs`.
-
-#### Installing dependencies for pipeline development
-If you intend to develop data pipelines, install the dependencies as follows:
-
+Dependencies are specified in `pyproject.toml` and can be installed:
 ```bash
-poetry install --only pipelines
-```
-
-#### Installing dependencies for doc set development
-If you intend to contribute to the datasets' documentation set (a.k.a. doc set), install the dependencies as follows:
-```bash
-poetry install --only docs
+poetry install
 ```
 
 ## Additional setup
