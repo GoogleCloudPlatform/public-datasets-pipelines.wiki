@@ -6,6 +6,8 @@ Here you will find code related to
 - the **data pipelines** that onboard [public datasets](https://console.cloud.google.com/marketplace/browse?filter=solution-type:dataset) into the program, and 
 - the **documentation set** consisting of overviews, tutorials, and samples that make use of the datasets
 
+Please use the table of contents on right to help you find what you need.
+
 For a conceptual overview of the data pipeline architecture, see [this blog post](https://cloud.google.com/blog/topics/developers-practitioners/datasets-google-cloud-introducing-our-new-reference-architecture).
 
 ## Contact us
