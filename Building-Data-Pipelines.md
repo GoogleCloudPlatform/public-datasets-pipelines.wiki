@@ -121,7 +121,7 @@ datasets/
        └── dataset.yaml
 ```
 
-Running the `generate_dag.py` script allows you to build and push your container images to [Google Container Registry](https://cloud.google.com/container-registry), where they can now be referenced in the `image` parameter of the `KubernetesPodOperator`.
+Running the `generate_dag.py` script allows you to build and push your container images to [Artifact Registry](https://cloud.google.com/artifact-registry), where they can now be referenced in the `image` parameter of the `KubernetesPodOperator`.
 
 Docker images will be built and pushed to GCR by default whenever the command above is run. To skip building and pushing images, use the optional `--skip-builds` flag.
 
